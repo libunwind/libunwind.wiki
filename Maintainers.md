@@ -20,12 +20,12 @@ But mostly, bias for acceptance as long as the change makes sense, since this is
 * Cut a new branch, vX.X-stable
 * Tag the new branch
 * Test the release: autoreconf; make distcheck
-** Note that distcheck does a 'packaging' step, and only includes files listed in Makefile.am.  If someone is complaining of missing distribution files, it's probably not listed in Makefile.am correctly.
+* * Note that distcheck does a 'packaging' step, and only includes files listed in Makefile.am.  If someone is complaining of missing distribution files, it's probably not listed in Makefile.am correctly.
 * Push branches / tag (git push vX.X-stable --tags) to github.
 * Make a new github 'release' and upload the package.
 * Savannah stuff:
-** Make a signature with gpg
-** Upload to http://download.savannah.nongnu.org/releases/libunwind/
+* * Make a signature with gpg
+* * Upload to http://download.savannah.nongnu.org/releases/libunwind/
 
 Let the rc stew for a couple weeks, then promote to non-RC, or cut a new RC if something comes up.  Bump minor versions as issues come up.
 
