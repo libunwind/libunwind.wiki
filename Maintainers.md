@@ -31,7 +31,7 @@ Let the rc stew for a couple weeks, then promote to non-RC, or cut a new RC if s
 
 ## Unfinished business / backlog of maintainer tasks.
 
-* Spin down savannah.  Mailing lists are already turned off, but likely we could stop pushing releases and uploading stuff there.  I never look at the issue tracker there.
+* Spin down savannah.  Mailing lists are already turned off, but likely we could stop pushing releases and uploading stuff there.  I never look at the issue tracker there.  The documentation is still useful: https://www.nongnu.org/libunwind/docs.html, not quite sure if that can be migrated to a github page or something instead.
 * The contbuild requires constant maintenance, it looks like x86 (32 bit) is currently failing.
 * Possibly build new debian RPMs ourselves?
 * Clean up the issue tracker, close old issues.
