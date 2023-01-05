@@ -15,3 +15,24 @@
 But mostly, bias for acceptance as long as the change makes sense, since this is a community project.
 
 ## Releases:
+
+* Update configure.ac with the new version
+* Cut a new branch, vX.X-stable
+* Tag the new branch
+* Test the release: autoreconf; make distcheck
+** Note that distcheck does a 'packaging' step, and only includes files listed in Makefile.am.  If someone is complaining of missing distribution files, it's probably not listed in Makefile.am correctly.
+* Push branches / tag (git push vX.X-stable --tags) to github.
+* Make a new github 'release' and upload the package.
+* Savannah stuff:
+** Make a signature with gpg
+** Upload to http://download.savannah.nongnu.org/releases/libunwind/
+
+Let the rc stew for a couple weeks, then promote to non-RC, or cut a new RC if something comes up.  Bump minor versions as issues come up.
+
+## Unfinished business / backlog of maintainer tasks.
+
+* Spin down savannah.  Mailing lists are already turned off, but likely we could stop pushing releases and uploading stuff there.  I never look at the issue tracker there.
+* The contbuild requires constant maintenance, it looks like x86 (32 bit) is currently failing.
+* Possibly build new debian RPMs ourselves?
+* Clean up the issue tracker, close old issues.
+* Remove old arches, like tilegx, which has already been removed from ubuntu.
