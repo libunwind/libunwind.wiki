@@ -8,7 +8,7 @@ Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-te
 |armhf    |14    |1    |0     | 15  | 30
 |aarch64  |29    |1    |2 (#512) |  0  | 32
 |riscv64  |29    |1    |0     |  1  | 31
-|ppc      |FTBFS
+|ppc      |24    | 1   | 0    |  6  | 31
 |ppc64    |18    |1    |0     | 12  | 31
 |ppcle    |18    |1    |0     | 12  | 31
 |s390x    |29    |1    |0     |  0  | 30
