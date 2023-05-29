@@ -1,6 +1,6 @@
 # Linux
 
-Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2023-05-26 are as follows.
+Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2023-05-29 are as follows.
 
 |Target   |PASS  |SKIP |XFAIL |FAIL |TOTAL
 |------   |---:  |---: |----: |---: |----:
