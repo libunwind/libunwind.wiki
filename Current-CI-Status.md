@@ -6,8 +6,8 @@ Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-te
 |------   |----: |---: |----:     |---: |----:
 |arm      | 17   | 1   | 0        | 12  | 30
 |armhf    | 15   | 1   | 0        | 14  | 30
-|aarch64  | 29   | 1   | 2 (#512) |  0  | 32
-|riscv64  | 29   | 1   | 1        |  0  | 31
+|aarch64  | 29   | 1   | 2 ([#512](https://github.com/libunwind/libunwind/issues/512)) |  0  | 32
+|riscv64  | 29   | 1   | 1 ([#519](https://github.com/libunwind/libunwind/issues/519)) |  0  | 31
 |ppc      | 24   | 1   | 0        |  6  | 31
 |ppc64    | 19   | 1   | 0        | 11  | 31
 |ppcle    | 18   | 1   | 0        | 12  | 31
@@ -16,5 +16,5 @@ Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-te
 |mips64   |  5   | 1   | 0        | 24  | 30
 |mipsel   | 16   | 1   | 0        | 13  | 30
 |mips64el |  5   | 1   | 0        | 24  | 30
-|x86      | 28   | 0   | 1        |  1  | 30
+|x86      | 28   | 0   | 1 ([#392](https://github.com/libunwind/libunwind/issues/392)) |  1  | 30
 |x86_64   | 36   | 2   | 0        |  0  | 38
