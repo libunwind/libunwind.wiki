@@ -18,3 +18,12 @@ Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-te
 |mips64el |  5   | 1   | 0        | 24  | 30
 |x86      | 28   | 0   | 1 ([#392](https://github.com/libunwind/libunwind/issues/392)) |  1 ([#393](https://github.com/libunwind/libunwind/issues/393)) | 30
 |x86_64   | 36   | 2   | 0        |  0  | 38
+
+# FreeBSD 13
+
+Manually verified on FreeBSD 13. Failure counts as of 2023-09-11 are as follows.
+
+|Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
+|------   |----: |---: |----:     |---: |----:
+|x86_64   | 36   | 0   | 0        |  0  | 36
+
