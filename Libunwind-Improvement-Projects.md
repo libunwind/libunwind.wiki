@@ -79,7 +79,11 @@ Build System
 
 ### Rationalize checks
 
-Are all the autoconf checks really required?
+- Are all the autoconf checks really required?
+
+### Rationalize `target_*` variables
+
+- `$arch` should be `$target_arch`
 
 ### Autoconf version
 
