@@ -1,16 +1,16 @@
-# Linux
+# linux-gnu
 
-Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2023-06-23 are as follows.
+Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2024-01-01 are as follows.
 
 |Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
 |------   |----: |---: |----:     |---: |----:
-|arm      | 17   | 1   | 0        | 12  | 30
+|arm      | 7    | 1   | 0        | 22  | 30
 |armhf    | 15   | 1   | 0        | 14  | 30
-|aarch64  | 29   | 1   | 2 ([#512](https://github.com/libunwind/libunwind/issues/512)) |  0  | 32
+|aarch64  | 31   | 1   | 2 ([#512](https://github.com/libunwind/libunwind/issues/512)) |  0  | 34
 |riscv64  | 29   | 1   | 1 ([#519](https://github.com/libunwind/libunwind/issues/519)) |  0  | 31
-|ppc      | 24   | 1   | 0        |  6 ([#562](https://github.com/libunwind/libunwind/issues/562)) | 31
-|ppc64    | 19   | 1   | 0        | 11  | 31
-|ppcle    | 18   | 1   | 0        | 12  | 31
+|ppc      | 25   | 1   | 4 ([#562](https://github.com/libunwind/libunwind/issues/562)) |  0  | 31
+|ppc64    | 19   | 2   | 0        | 11  | 32
+|ppcle    | 20   | 1   | 0        | 11  | 32
 |s390x    | 29   | 1   | 0        |  0  | 30
 |mips     |  9   | 1   | 0        | 20  | 30
 |mips64   |  5   | 1   | 0        | 24  | 30
