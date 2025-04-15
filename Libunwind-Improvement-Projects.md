@@ -3,10 +3,11 @@ Supported Hosts and Targets
 
 ### Remove support for untestable target CPUs
 
-Without any hardware available for testing it is not possible to support these CPU targets going forward. Deprecate in 1.8 and remove in 1.9.
+Without any hardware or emulators available for testing it is not possible to support these CPU targets going forward. Deprecate in 1.8 and remove in 1.9.
 
 - HPPA
 - IA64
+- sh
 
 ### Remove support for untestable host OSes
 
