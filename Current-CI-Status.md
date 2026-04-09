@@ -1,29 +1,60 @@
 # linux-gnu
 
-Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2024-01-01 are as follows.
+The GNU runtime is the basis of most Linux distributions.
+
+Current Continuous Integration tests run on Ubuntu 20.04 using QEMU for cross-testing where required.  Failure counts as of 2026-04-09 are as follows.
 
 |Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
 |------   |----: |---: |----:     |---: |----:
-|arm      | 7    | 1   | 0        | 22  | 30
-|armhf    | 15   | 1   | 0        | 14  | 30
-|aarch64  | 31   | 1   | 2 ([#512](https://github.com/libunwind/libunwind/issues/512)) |  0  | 34
-|riscv64  | 29   | 1   | 1 ([#519](https://github.com/libunwind/libunwind/issues/519)) |  0  | 31
-|ppc      | 25   | 1   | 4 ([#562](https://github.com/libunwind/libunwind/issues/562)) |  0  | 31
-|ppc64    | 19   | 2   | 0        | 11  | 32
-|ppcle    | 20   | 1   | 0        | 11  | 32
-|s390x    | 29   | 1   | 0        |  0  | 30
-|mips     |  9   | 1   | 0        | 20  | 30
-|mips64   |  5   | 1   | 0        | 24  | 30
-|mipsel   | 16   | 1   | 0        | 13  | 30
-|mips64el |  5   | 1   | 0        | 24  | 30
-|x86      | 29   | 0   | 1 ([#392](https://github.com/libunwind/libunwind/issues/392)) |  0 | 30
-|x86_64   | 36   | 2   | 0        |  0  | 38
+|arm      | 34   | 1   | 4        |  0  | 39
+|armhf    | 34   | 1   | 4        |  0  | 39
+|aarch64  | 40   | 1   | 0        |  0  | 41
+|riscv64  | 36   | 1   | 0        |  0  | 37
+|ppc      | 30   | 1   | 5 ([#562](https://github.com/libunwind/libunwind/issues/562)) |  2  | 38
+|ppc64    | 27   | 2   | 0        | 10  | 39
+|ppc64le  | 30   | 1   | 0        |  8  | 30
+|s390x    | 33   | 1   | 0        |  2  | 36
+|mips     | 14   | 1   | 0        | 21  | 36
+|mips64   | 33   | 1   | 0        |  2  | 36
+|mipsel   | 21   | 1   | 0        | 14  | 36
+|mips64el | 33   | 1   | 0        |  2  | 36
+|x86      | 36   | 0   | 1 ([#392](https://github.com/libunwind/libunwind/issues/392)) |  0 | 37
+|x86_64   | 42   | 2   | 0        |  0  | 44
 
-# FreeBSD 13
+# linux-musl
 
-Manually verified on FreeBSD 13. Failure counts as of 2023-09-11 are as follows.
+The MUSL C runtime is the base of some alternative Linux distros such as Alpine Linux.
 
 |Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
 |------   |----: |---: |----:     |---: |----:
-|x86_64   | 36   | 0   | 0        |  0  | 36
+|aarch64  | 36   | 5   | 0        |  6  | 47
+|ppc64le  |  -   | -   | -        |  -  | FTBFS
+|riscv64  |  -   | -   | -        |  -  | FTBFS
+|x86_64   | 31   | 2   | 0        | 11  | 44
 
+# FreeBSD 14
+
+Manually verified on FreeBSD 14.3. Failure counts as of 2026-04-09 are as follows.
+
+|Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
+|------   |----: |---: |----:     |---: |----:
+|aarch64  | 42   | 0   | 0        |  3  | 45
+|x86_64   | 42   | 0   | 0        |  0  | 42
+
+# FreeBSD 15
+
+Manually verified on FreeBSD 15.0 Failure counts as of 2026-04-09 are as follows.
+
+|Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
+|------   |----: |---: |----:     |---: |----:
+|aarch64  | 43   | 0   | 0        |  2  | 45
+|x86_64   | 42   | 0   | 0        |  0  | 42
+
+# QNX 8.0
+
+Manually verified on QNX 8.0. Failure counts as of 2026-04-09 are as follows.
+
+|Target   | PASS |SKIP |XFAIL     |FAIL |TOTAL
+|------   |----: |---: |----:     |---: |----:
+|aarch64  | 32   | 0   | 0        |  2  | 34
+|x86_64   | 27   | 0   | 0        |  0  | 27
